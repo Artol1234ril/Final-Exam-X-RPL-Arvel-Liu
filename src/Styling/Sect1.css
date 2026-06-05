@@ -1,0 +1,135 @@
+.sect1-main-container {
+  width: 100%;
+  min-height: 120vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg);
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.sect1-main {
+  max-width: 1200px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+.sect1-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sect1-title {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  color: #1e2229;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.sect1-description {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 300;
+  font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+  color: #636e72;
+  line-height: 1.5;
+  margin: 0;
+  margin-bottom: 0.5rem;
+}
+
+.sect1-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    color: #3b82f6;
+    text-decoration: underline;
+    font-family: 'Lexend', sans-serif;
+}
+
+
+.sect1-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;       
+  max-height: 650px;
+
+}
+
+.sect1-img {
+  position: absolute;
+  border-radius: 2px;
+  
+  object-fit: cover;
+
+}
+
+
+.sect1-img.one {
+  width: 20%;
+  aspect-ratio: 2 / 3;
+  left: 5%;
+  top: 10%;
+  z-index: 1;
+  height: 40%;
+}
+
+.sect1-img.two {
+  width: 100%;
+  aspect-ratio: 13 / 11;
+  left: 20%;
+  top: 8%;
+  height: 100%;
+  z-index: 3;
+}
+
+.sect1-img.three {
+  width: 43%;
+  aspect-ratio: 14 / 9;
+  left: 5%;
+  top: 60%;
+  bottom: 8%;
+  z-index: 4;
+   height:30%; 
+}
+
+.sect1-img.four {
+  width: 7%;
+  aspect-ratio: 1 / 1;
+  left: 43%;
+  top: 58%;
+  z-index: 5;
+  border-radius: 8px;
+  background-color:var(--unguterang) ;
+}
+
+/* ── Tablet ── */
+@media (max-width: 768px) {
+  .sect1-main {
+    grid-template-columns: 1fr;
+  }
+
+  .sect1-image {
+    aspect-ratio: 4 / 3;
+    max-height: 360px;
+  }
+}
+
+/* ── Mobile ── */
+@media (max-width: 480px) {
+  .sect1-image {
+    aspect-ratio: 3 / 2;
+    max-height: 260px;
+  }
+
+  .sect1-img {
+    border-radius: 8px;
+  }
+}

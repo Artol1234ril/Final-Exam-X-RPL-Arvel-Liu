@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;700;800&display=swap');
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#root {
+    height: 100%;
+    width: 100%;
+}
+#root{
+    --ungu :rgba(84, 104, 231, 0.5);
+    --unguterang: #5468E7;
+    --bg: #f8f9fa;
+    --biru: #3b82f6;
+    --tua:#232340;
+}
+.icons-link {
+    display: flex;
+    align-items: center;
+    line-height: 1;
+}

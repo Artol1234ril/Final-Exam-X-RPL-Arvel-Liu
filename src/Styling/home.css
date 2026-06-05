@@ -1,0 +1,171 @@
+.home-main-container {
+    height: 100vh;
+    width: 100%; /* Changed from 'auto' to ensure it takes full screen width */
+    background-image: linear-gradient(
+        to right, 
+        rgba(15, 23, 42, 0.95) 0%,    
+        rgba(15, 23, 42, 0.85) 35%,   
+        rgba(15, 23, 42, 0.2) 70%,    
+        rgba(15, 23, 42, 0) 100%       
+    ), 
+    url(../assets/background1.png);
+    
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    color: #ffffff; 
+    box-sizing: border-box;
+}
+
+/* Navbar Layout Elements */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Aligns links and logo perfectly straight vertically */
+    padding: 20px 50px;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center; /* Fixes alignment for the trailing dot */
+    gap: 2px;
+    font-size: 30px;
+    font-family: 'Lexend', sans-serif;
+    font-weight: 700;
+}
+
+.nav-logo-sub {
+    color: var(--unguterang);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Lexend', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 8px 12px;
+    border-radius: 4px;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+/* Hover underline animation */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #ffffff; /* Added color so the line is visible */
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+#get-access-link {
+    background-color: var(--ungu);
+    border-radius: 4px; 
+}
+
+
+.home-content {
+    display: flex;
+    margin-top: 120px;
+    margin-left: 70px;
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 5px;
+}
+
+.home-title {
+    font-size: 48px; 
+    margin: 0;
+    font-weight: 700;
+    font-family: 'Lexend', sans-serif;
+    line-height: 1.2;
+}
+
+.home-description {
+    margin-top: 20px;
+    font-family: "Lexend", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+
+
+.home-form {    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    margin-top: 40px;
+    font-family: 'Lexend', sans-serif;
+}
+
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-width: 320px; 
+}
+
+.home-input {
+    width: 100%;
+    background-color: #f8fafc;
+    border: none;
+    border-radius: 8px; 
+    padding: 16px 48px 16px 20px; 
+    font-family: 'Lexend', sans-serif;
+    font-size: 16px;
+    color: #1e1b4b;
+    outline: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+
+.input-icon {
+    position: absolute;
+    right: 20px; 
+    color: #5c62ec; 
+    font-size: 22px;
+    pointer-events: none; 
+    z-index: 2;
+    display: block !important;
+}
+
+.home-button {
+    background-color: var(--unguterang);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px; 
+    padding: 16px 32px;
+    font-family: 'Lexend', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(92, 98, 236, 0.2);
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.home-button:hover {
+    filter: brightness(1.1); 
+}
+
+.home-button:active {
+    transform: scale(0.98); 
+}
